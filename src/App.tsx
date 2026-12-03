@@ -144,9 +144,9 @@ export default function App() {
     <div className="relative h-[100dvh] min-h-0 text-slate-800 flex flex-col font-sans selection:bg-amber-400 selection:text-slate-900 overflow-hidden">
       <LiquidBackground />
 
-      {/* A felső sáv nem része a görgethető tartalomnak: a cím ezért akkor is
-          a képernyő tetején marad, amikor a kerék alatti tartalmat görgetjük. */}
-      <nav className="relative z-20 w-full flex-none min-h-[76px] sm:min-h-[88px] px-4 sm:px-8 py-3 sm:py-4 flex items-center justify-end pointer-events-auto">
+      {/* A fejléc és a vezérlőgombok közös, nem görgethető sávban vannak.
+          A sáv elég magas ahhoz, hogy a középre tett cím ne lógjon rá a kerékre. */}
+      <nav className="relative z-20 w-full h-[132px] sm:h-[140px] flex-none px-4 sm:px-8 pt-3 sm:pt-4 flex items-start justify-end pointer-events-auto">
         {stage === 'wheel' && (
           <div
             id="fortune-wheel-home-brand"
