@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { GameRecord } from '../types';
 import { TOPICS } from '../data/topics';
+import { DEFAULT_QUESTIONS } from '../data/defaultQuestions';
 import { playFanfareSound } from '../utils/audio';
 import { Shield, CheckCircle2, XCircle, RotateCcw, Trophy, ListChecks, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
@@ -181,6 +182,11 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
               <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 bg-slate-50/50">
                 {record.answers.map((ans, idx) => {
                   const topic = TOPICS[ans.topicId];
+                  const sourceQuestion = DEFAULT_QUESTIONS.find((question) => question.id === ans.questionId && question.questionText === ans.questionText);
+                  const answerOptions = ans.options || sourceQuestion?.options || [];
+                  const correctAnswer = answerOptions[ans.correctOptionIndex];
+                  const selectedAnswer = answerOptions[ans.selectedOptionIndex];
+                  const explanation = ans.explanation || sourceQuestion?.explanation || 'Ehhez a korábbi kérdéshez nem áll rendelkezésre külön magyarázat.';
                   return (
                     <div
                       key={idx}
@@ -216,9 +222,14 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
                         {ans.questionText}
                       </h4>
 
+                      <div className="mb-3 space-y-1 text-xs sm:text-sm text-slate-700">
+                        {correctAnswer && <p><strong>Helyes válasz:</strong> {correctAnswer}</p>}
+                        {selectedAnswer && !ans.isCorrect && <p><strong>A választásod:</strong> {selectedAnswer}</p>}
+                      </div>
+
                       <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-700">
-                        <strong className="text-amber-700 block mb-1">Megjegyzés:</strong>
-                        {ans.explanation || 'A forrásdokumentum ehhez a kérdéshez nem tartalmazott külön magyarázatot.'}
+                        <strong className="text-amber-700 block mb-1">Miért ez a helyes válasz?</strong>
+                        {explanation}
                       </div>
                     </div>
                   );

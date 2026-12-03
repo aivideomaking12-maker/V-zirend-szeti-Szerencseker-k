@@ -811,12 +811,12 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-slate-600 mb-1">Magyarázat (opcionális)</label>
+                <label className="block text-xs font-bold text-slate-600 mb-1">Rövid szakmai magyarázat</label>
                 <textarea
                   name="explanation"
                   rows={2}
                   defaultValue={editingQuestion?.explanation || ''}
-                  placeholder="Opcionális magyarázat vagy kiegészítő információ..."
+                  placeholder="Röviden indokold meg a helyes választ..."
                   className="w-full p-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-500"
                 />
               </div>

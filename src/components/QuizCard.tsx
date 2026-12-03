@@ -52,6 +52,7 @@ export const QuizCard: React.FC<QuizCardProps> = ({
       questionText: question.questionText,
       selectedOptionIndex: selectedIndex,
       correctOptionIndex: question.correctIndex,
+      options: question.options,
       isCorrect,
       explanation: question.explanation,
     });
@@ -190,8 +191,15 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                       : 'Nem helyes válasz.'}
                   </span>
                 </div>
+                <div className="mb-2 space-y-1 text-xs sm:text-sm leading-relaxed">
+                  <p><strong>Helyes válasz:</strong> {question.options[question.correctIndex]}</p>
+                  {selectedIndex !== question.correctIndex && selectedIndex !== null && (
+                    <p><strong>A választásod:</strong> {question.options[selectedIndex]}</p>
+                  )}
+                </div>
                 <p className="text-xs sm:text-sm font-medium leading-relaxed">
-                  {question.explanation || 'A helyes válasz zöld színnel van megjelölve.'}
+                  <strong className="block mb-0.5">Miért ez a helyes válasz?</strong>
+                  {question.explanation || 'A kérdéshez nem tartozik külön magyarázat.'}
                 </p>
               </div>
 
