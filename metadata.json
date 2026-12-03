@@ -1,0 +1,8 @@
+{
+  "name": "Vizirendészeti Szerencsekerék",
+  "description": "Interaktív vízirendészeti szerencsekerék és kvízjáték három témakörrel: Fürdőzés szabályai, Viharjelzés, valamint csónakkal és vízisporteszközzel való közlekedés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
