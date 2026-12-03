@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+/* Az alkalmazás egyetlen viewport-magas keretből áll; a görgetés a fő tartalomé. */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+}
+
+
 @keyframes cloudMove {
   0% {
     transform: translateX(-10vw);
