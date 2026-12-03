@@ -32,6 +32,7 @@ export interface GameAnswer {
   questionText: string;
   selectedOptionIndex: number;
   correctOptionIndex: number;
+  options?: string[];
   isCorrect: boolean;
   explanation: string;
 }
