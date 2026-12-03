@@ -220,7 +220,7 @@ export default function App() {
       )}
 
       <footer className="relative z-10 w-full py-2.5 px-4 text-center text-[11px] sm:text-xs text-slate-500 bg-white/40 backdrop-blur-sm border-t border-white/50">
-        <span>Somogy Vármegyei Rendőr-főkapitányság • Vizirendészeti Szerencsekerék</span>
+        <span>Somogy Megyei Rendőr-főkapitányság • Balatoni Vízirendészeti Rendőrkapitányság • Készítette: H. Valentin</span>
       </footer>
     </div>
   );
