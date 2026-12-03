@@ -49,7 +49,27 @@ export function loadQuestions(): Question[] {
         q.correctIndex >= 0 &&
         q.correctIndex < q.options.length
       );
-      if (validQuestions.length > 0) return validQuestions;
+      if (validQuestions.length > 0) {
+        const defaultQuestionById = new Map(
+          DEFAULT_QUESTIONS.map((question) => [question.id, question] as const)
+        );
+        const hydratedQuestions = validQuestions.map((question) => {
+          const storedExplanation = typeof question.explanation === 'string'
+            ? question.explanation.trim()
+            : '';
+          const defaultQuestion = defaultQuestionById.get(question.id);
+          const defaultExplanation = defaultQuestion?.questionText === question.questionText
+            ? defaultQuestion.explanation
+            : '';
+          const explanation = storedExplanation || defaultExplanation;
+          return { ...question, explanation };
+        });
+        // A korábban elmentett üres magyarázatokat az új szakmai szövegekkel egészítjük ki.
+        if (hydratedQuestions.some((question, index) => question.explanation !== (validQuestions[index] as Question).explanation)) {
+          saveQuestions(hydratedQuestions);
+        }
+        return hydratedQuestions;
+      }
     }
 
     saveQuestions(DEFAULT_QUESTIONS);
