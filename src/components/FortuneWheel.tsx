@@ -1,4 +1,5 @@
 import React, { useRef, useState, useEffect, useCallback } from 'react';
+import { createPortal } from 'react-dom';
 import { TopicInfo, TopicId } from '../types';
 import { TOPIC_LIST } from '../data/topics';
 import { playWheelTickSound } from '../utils/audio';
@@ -182,25 +183,30 @@ export const FortuneWheel: React.FC<FortuneWheelProps> = ({
 
   return (
     <div className="w-full max-w-5xl mx-auto px-4 pt-6 pb-2 sm:pt-8 sm:pb-4 flex flex-col items-center z-10 relative overflow-visible">
-      {/* Középre igazított, kétsoros márkajelzés */}
-      <div
-        id="fortune-wheel-home-brand"
-        className="fixed top-16 lg:top-4 left-1/2 -translate-x-1/2 z-40 flex items-center justify-center gap-2.5 sm:gap-3 rounded-2xl bg-white/90 backdrop-blur-md border border-sky-100 px-3 py-2 sm:px-5 sm:py-3 shadow-xl shadow-sky-900/15 max-w-[calc(100vw-1.5rem)]"
-      >
-        <img
-          src="/logo.png"
-          alt="Rendőrségi logó"
-          className="w-9 h-9 sm:w-12 sm:h-12 object-contain shrink-0"
-        />
-        <h1 className="flex flex-col items-center justify-center text-center leading-[0.98] whitespace-nowrap">
-          <span className="text-base sm:text-2xl md:text-3xl font-black tracking-wide text-sky-700 drop-shadow-sm">
-            Vízirendészeti
-          </span>
-          <span className="text-lg sm:text-3xl md:text-4xl font-black tracking-tight text-amber-600 drop-shadow-sm">
-            Szerencsekerék
-          </span>
-        </h1>
-      </div>
+      {/* A márkajelzés közvetlenül a body-ba kerül portállal, így a játék
+          görgethető tartalmától és az esetleges overflow konténerektől függetlenül rögzített marad. */}
+      {createPortal(
+        <div
+          id="fortune-wheel-home-brand"
+          className="fixed top-16 lg:top-4 left-1/2 -translate-x-1/2 z-[1000] flex items-center justify-center gap-2.5 sm:gap-3 rounded-2xl bg-white/90 backdrop-blur-md border border-sky-100 px-3 py-2 sm:px-5 sm:py-3 shadow-xl shadow-sky-900/15 max-w-[calc(100vw-1.5rem)]"
+          style={{ position: 'fixed', zIndex: 1000 }}
+        >
+          <img
+            src="/logo.png"
+            alt="Rendőrségi logó"
+            className="w-9 h-9 sm:w-12 sm:h-12 object-contain shrink-0"
+          />
+          <h1 className="flex flex-col items-center justify-center text-center leading-[0.98] whitespace-nowrap">
+            <span className="text-base sm:text-2xl md:text-3xl font-black tracking-wide text-sky-700 drop-shadow-sm">
+              Vízirendészeti
+            </span>
+            <span className="text-lg sm:text-3xl md:text-4xl font-black tracking-tight text-amber-600 drop-shadow-sm">
+              Szerencsekerék
+            </span>
+          </h1>
+        </div>,
+        document.body
+      )}
 
       {/* Main Wheel Area - Maximized size, filling screen */}
       <div className="relative flex flex-col items-center justify-center my-1 sm:my-3 pt-6 sm:pt-8 overflow-visible">
