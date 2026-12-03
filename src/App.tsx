@@ -141,11 +141,33 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen text-slate-800 flex flex-col font-sans selection:bg-amber-400 selection:text-slate-900 overflow-x-hidden">
+    <div className="relative h-[100dvh] min-h-0 text-slate-800 flex flex-col font-sans selection:bg-amber-400 selection:text-slate-900 overflow-hidden">
       <LiquidBackground />
 
-      <nav className="relative z-20 w-full px-4 sm:px-8 py-3 sm:py-4 flex items-center justify-end pointer-events-auto">
-        <div className="flex items-center gap-2">
+      {/* A felső sáv nem része a görgethető tartalomnak: a cím ezért akkor is
+          a képernyő tetején marad, amikor a kerék alatti tartalmat görgetjük. */}
+      <nav className="relative z-20 w-full flex-none min-h-[76px] sm:min-h-[88px] px-4 sm:px-8 py-3 sm:py-4 flex items-center justify-end pointer-events-auto">
+        {stage === 'wheel' && (
+          <div
+            id="fortune-wheel-home-brand"
+            className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center gap-2 sm:gap-3 rounded-2xl bg-white/90 backdrop-blur-md border border-sky-100 px-2.5 py-2 sm:px-5 sm:py-3 shadow-xl shadow-sky-900/15 max-w-[calc(100%-7.5rem)]"
+          >
+            <img
+              src="/logo.png"
+              alt="Rendőrségi logó"
+              className="w-8 h-8 sm:w-12 sm:h-12 object-contain shrink-0"
+            />
+            <h1 className="flex flex-col items-center justify-center text-center leading-[0.98] whitespace-nowrap">
+              <span className="text-sm sm:text-2xl md:text-3xl font-black tracking-wide text-sky-700 drop-shadow-sm">
+                Vízirendészeti
+              </span>
+              <span className="text-base sm:text-3xl md:text-4xl font-black tracking-tight text-amber-600 drop-shadow-sm">
+                Szerencsekerék
+              </span>
+            </h1>
+          </div>
+        )}
+        <div className="relative z-10 flex items-center gap-2">
           <button
             id="global-sound-toggle-btn"
             onClick={handleToggleSound}
@@ -172,7 +194,7 @@ export default function App() {
         </div>
       </nav>
 
-      <main className="relative z-10 flex-1 flex flex-col justify-center items-center py-2 sm:py-6">
+      <main className="relative z-10 flex-1 min-h-0 overflow-y-auto overscroll-contain flex flex-col justify-start items-center py-2 sm:py-6">
         {stage === 'wheel' && (
           <FortuneWheel
             onSelectTopic={handleSelectTopicFromWheel}
@@ -219,8 +241,8 @@ export default function App() {
         />
       )}
 
-      <footer className="relative z-10 w-full py-2.5 px-4 text-center text-[11px] sm:text-xs text-slate-500 bg-white/40 backdrop-blur-sm border-t border-white/50">
-        <span>Somogy Megyei Rendőr-főkapitányság • Balatoni Vízirendészeti Rendőrkapitányság • Készítette: H. Valentin</span>
+      <footer className="relative z-10 w-full flex-none py-2.5 px-4 text-center text-[11px] sm:text-xs text-slate-500 bg-white/40 backdrop-blur-sm border-t border-white/50">
+        <span>Somogy Vármegyei Rendőr-főkapitányság • Vizirendészeti Szerencsekerék</span>
       </footer>
     </div>
   );
