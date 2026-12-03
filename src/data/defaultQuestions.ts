@@ -12,7 +12,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "csónak",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'A gumimatrac felfújható úszóeszköz; használata fürdésnek minősül, ezért a fürdőzés szabályai vonatkoznak rá.',
   },
   {
     id: "furdozes_2",
@@ -24,7 +24,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "Balatonfüred",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A Balatoni Vízirendészeti Rendőrkapitányság székhelye Siófok; innen látják el a tó vízirendészeti feladatainak irányítását.',
   },
   {
     id: "furdozes_3",
@@ -36,7 +36,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "113",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A 112 az egységes európai segélyhívó szám; sürgős rendőrségi, mentő- vagy katasztrófavédelmi segítség kérhető rajta.',
   },
   {
     id: "furdozes_4",
@@ -48,7 +48,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "a hullám olyan erős, hogy hiába úszunk nem haladunk semerre",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A hullámzás ronthatja a tájékozódást és a légzést, víznyelést és gyors kifáradást okozhat, valamint elsodorhat.',
   },
   {
     id: "furdozes_5",
@@ -60,7 +60,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "azért veszélyes, mert ott egy folyamatos őrvény áramlik és lehúzza az embereket a mélybe",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'A „marás” hirtelen mélyülő mederrész; a sekély vízből váratlanul mély vízbe kerülés veszélyes helyzetet teremthet.',
   },
   {
     id: "furdozes_6",
@@ -72,7 +72,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "vörös-fehér-vörös függőleges csíkozású bója",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A kijelölt fürdőhely vízi határát vörös-fehér, függőlegesen csíkozott bóják jelzik.',
   },
   {
     id: "furdozes_7",
@@ -84,7 +84,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "1817",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A 1817-es ingyenes segélyhívó közvetlenül a Balatoni Vízirendészeti Rendőrkapitányság ügyeletére kapcsol, éjjel-nappal.',
   },
   {
     id: "furdozes_8",
@@ -96,7 +96,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "szörf",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A vízibicikli úszóeszköz; használata fürdésnek minősül, ezért a fürdőzés korlátozásai erre is érvényesek.',
   },
   {
     id: "furdozes_9",
@@ -108,7 +108,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "120cm",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A tavakon a 120 cm-nél mélyebb víz határát „120 cm” feliratú jelzőtáblával kell megjelölni.',
   },
   {
     id: "furdozes_10",
@@ -120,7 +120,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "a Balatonban csak valamilyen mentőeszközzel fürödhetünk, a medencében anélkül is lehet fürdőzni",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'A medencében rendszerint ismert és látható a vízmélység; a Balatonban a meder változó és nehezen áttekinthető.',
   },
   {
     id: "vihar_1",
@@ -132,7 +132,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "tiszta szép idő következik",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A villogó fény viharveszélyre és kedvezőtlen időjárásra figyelmeztet; a jelzőberendezés az aktuális fokozatot mutatja.',
   },
   {
     id: "vihar_2",
@@ -144,7 +144,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "sárga",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A balatoni viharjelző lámpák sárga fényfelvillanásokkal jelzik az érvényes viharjelzési fokozatot.',
   },
   {
     id: "vihar_3",
@@ -156,7 +156,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "60",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Az elsőfokú jelzés percenként 45 sárga felvillanás; erős, 40–60 km/h közötti szélerősödésre figyelmeztet.',
   },
   {
     id: "vihar_4",
@@ -168,7 +168,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "90",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A másodfokú jelzés percenként 90 sárga felvillanás; 60 km/h-t meghaladó, viharos széllökésekre figyelmeztet.',
   },
   {
     id: "vihar_5",
@@ -180,7 +180,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 500 méter",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Vízieszköz kísérete nélkül a Balaton Veszprém és Zala vármegyei részén 500 méternél messzebb tilos fürödni.',
   },
   {
     id: "vihar_6",
@@ -192,7 +192,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 500 méterre",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Elsőfokú viharjelzéskor a parttól számított 500 méteres sávon belül szabad fürödni; azon túl tilos.',
   },
   {
     id: "vihar_7",
@@ -204,7 +204,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 50 méter",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Másodfokú viharjelzéskor tilos a vízben tartózkodni, ezért fürdeni sem szabad.',
   },
   {
     id: "vihar_8",
@@ -216,7 +216,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 1000 méter",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Somogy vármegye Balatonhoz tartozó területén vízijármű kísérete nélkül 1000 méteren túl tilos fürödni.',
   },
   {
     id: "vihar_9",
@@ -228,7 +228,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "vízen",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'A viharjelző rendszer part menti és tóközepi állomásokat is használ, hogy a jelzés a vízről is észlelhető legyen.',
   },
   {
     id: "vihar_10",
@@ -240,7 +240,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "április 01.-október 31. közötti időszakban",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A balatoni viharjelző szolgálat április 1-jétől október 31-éig működik.',
   },
   {
     id: "csonak_1",
@@ -252,7 +252,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "16 éves életkor betöltésével, úszni tudással, vízterület és közlekedési szabályok ismeretével, és kellő gyakorlattal",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Egyedüli használatnál legalább 14 éves kor, úszástudás, kellő gyakorlat, valamint a hajózási és helyi szabályok ismerete szükséges.',
   },
   {
     id: "csonak_2",
@@ -264,7 +264,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "evező",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Az evező kötelező alapfelszerelés; a szükséges darabszám a csónak hajtásához és a benne tartózkodók számához igazodik.',
   },
   {
     id: "csonak_3",
@@ -276,7 +276,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "minden személynek a vezetőn kívül",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Mentőmellényt kell viselnie a 14 év alattiaknak és az úszni nem tudóknak; ezt a csónak vezetőjének indulás előtt ellenőriznie kell.',
   },
   {
     id: "csonak_4",
@@ -288,7 +288,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 1500 méter",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A Balatonon a csónak főszabály szerint legfeljebb 1500 méterre távolodhat el a parttól; külön feltételek és kivételek is vannak.',
   },
   {
     id: "csonak_5",
@@ -300,7 +300,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "1500 méter",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A menetben lévő nagyhajó előtt, annak haladási irányában 1000 méteren belül tilos keresztezni az útvonalát.',
   },
   {
     id: "csonak_6",
@@ -312,7 +312,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "igen, csak a fürdőzők akadályoztatása nélkül",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'A kijelölt fürdőhelyen főszabály szerint tilos a közlekedés; kivétel az oda szóló engedélyezett kikötőhely vagy az engedélyezett vízi munka.',
   },
   {
     id: "csonak_7",
@@ -324,7 +324,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "legfeljebb 500 méterre",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Elsőfokú viharjelzéskor a csónak csak a parttól számított 500 méteres sávon belül közlekedhet.',
   },
   {
     id: "csonak_8",
@@ -336,7 +336,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "nem lehet közlekedni",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'Másodfokú viharjelzéskor csónakkal közlekedni tilos; a veszélyes időjárás miatt biztonságba kell jutni.',
   },
   {
     id: "csonak_9",
@@ -348,7 +348,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "nem csak éjszaka és korlátozott látási viszonyok között történő közlekedésnél",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Főszabály szerint mentőmellény szükséges; emberi erővel hajtott eszközön 14 év feletti, úszni tudó használónál úszást segítő mellény vagy biztonsági bokapánt is elegendő.',
   },
   {
     id: "csonak_10",
@@ -360,7 +360,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "1817",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A 1817-es ingyenes segélyhívó közvetlenül a Balatoni Vízirendészeti Rendőrkapitányság ügyeletére kapcsol; a 112 is hívható.',
   },
   {
     id: "csonak_11",
@@ -372,7 +372,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "18 éves életkor betöltésével, úszni tudással, vízterület és közlekedési szabályok ismeretével, és kellő gyakorlattal",
     ],
     correctIndex: 0,
-    explanation: '',
+    explanation: 'Több személy esetén a kijelölt vezetőnek legalább 16 évesnek kell lennie, úsznia kell tudnia, és ismernie kell a hajózási, valamint helyi szabályokat.',
   },
   {
     id: "csonak_12",
@@ -383,7 +383,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "NEM",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'Vízisporteszközzel éjszaka nem szabad közlekedni; korlátozott látási viszonyok között szintén tilos.',
   },
   {
     id: "csonak_13",
@@ -395,7 +395,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "1500 méterig történő láthatóságot",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'Korlátozott látási viszonynak az számít, ha a látótávolság 1000 méter alá csökken.',
   },
   {
     id: "csonak_14",
@@ -407,7 +407,7 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "18 év",
     ],
     correctIndex: 1,
-    explanation: '',
+    explanation: 'Gépi hajtású csónakot legalább 17 éves személy vezethet, ha úszni tud, és rendelkezik a szükséges gyakorlattal és szabályismerettel.',
   },
   {
     id: "csonak_15",
@@ -419,6 +419,6 @@ export const DEFAULT_QUESTIONS: Question[] = [
       "Rendőrség",
     ],
     correctIndex: 2,
-    explanation: '',
+    explanation: 'A vízi közlekedés szabályainak megtartását a rendőrség, azon belül a vízirendészeti szervek ellenőrzik.',
   },
 ];
