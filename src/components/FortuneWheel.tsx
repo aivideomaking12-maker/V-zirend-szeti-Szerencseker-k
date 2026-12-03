@@ -182,19 +182,24 @@ export const FortuneWheel: React.FC<FortuneWheelProps> = ({
 
   return (
     <div className="w-full max-w-5xl mx-auto px-4 pt-6 pb-2 sm:pt-8 sm:pb-4 flex flex-col items-center z-10 relative overflow-visible">
-      {/* Állandó márkajelzés */}
+      {/* Középre igazított, kétsoros márkajelzés */}
       <div
         id="fortune-wheel-home-brand"
-        className="fixed top-3 left-3 sm:top-5 sm:left-5 z-40 flex items-center gap-2 sm:gap-2.5 rounded-xl bg-white/85 backdrop-blur-md border border-white/90 px-2 py-1.5 sm:px-3 sm:py-2 shadow-lg shadow-sky-500/10 text-left"
+        className="fixed top-16 lg:top-4 left-1/2 -translate-x-1/2 z-40 flex items-center justify-center gap-2.5 sm:gap-3 rounded-2xl bg-white/90 backdrop-blur-md border border-sky-100 px-3 py-2 sm:px-5 sm:py-3 shadow-xl shadow-sky-900/15 max-w-[calc(100vw-1.5rem)]"
       >
         <img
           src="/logo.png"
           alt="Rendőrségi logó"
-          className="w-8 h-8 sm:w-10 sm:h-10 object-contain"
+          className="w-9 h-9 sm:w-12 sm:h-12 object-contain shrink-0"
         />
-        <span className="text-xs sm:text-sm font-black tracking-tight text-slate-800 leading-tight">
-          Vizirendészeti Szerencsekerék
-        </span>
+        <h1 className="flex flex-col items-center justify-center text-center leading-[0.98] whitespace-nowrap">
+          <span className="text-base sm:text-2xl md:text-3xl font-black tracking-wide text-sky-700 drop-shadow-sm">
+            Vízirendészeti
+          </span>
+          <span className="text-lg sm:text-3xl md:text-4xl font-black tracking-tight text-amber-600 drop-shadow-sm">
+            Szerencsekerék
+          </span>
+        </h1>
       </div>
 
       {/* Main Wheel Area - Maximized size, filling screen */}
